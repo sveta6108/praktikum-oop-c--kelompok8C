@@ -203,7 +203,7 @@ Ringkasan stok akhir berdasarkan output daftar:
 
 **Tambah alat baru**
 
-![Output tambah alat](docs/tambah_alat.jpg)
+![Output tambah alat](tambah_alat.jpg)
 
 **Tambah jumlah alat**
 
