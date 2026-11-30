@@ -203,23 +203,23 @@ Ringkasan stok akhir berdasarkan output daftar:
 
 **Tambah alat baru**
 
-![Output tambah alat](docs/screenshot/tambah_alat.png)
+![Output tambah alat](docs/screenshot/tambah_alat.jng)
 
 **Tambah jumlah alat**
 
-![Output tambah jumlah](docs/screenshot/tambah_multimeter.png)
+![Output tambah jumlah](docs/screenshot/tambah_multimeter.jng)
 
 **Kurangi jumlah alat**
 
-![Output kurangi jumlah](docs/screenshot/kurangi_neraca.png)
+![Output kurangi jumlah](docs/screenshot/kurangi_neraca.jng)
 
 **Tampilkan info satu alat**
 
-![Output info alat](docs/screenshot/info_alat.png)
+![Output info alat](docs/screenshot/info_alat.jng)
 
 **Tampilkan seluruh daftar alat**
 
-![Output seluruh daftar](docs/screenshot/daftar_alat.png)
+![Output seluruh daftar](docs/screenshot/daftar_alat.jng)
 
 ## 7. Pembagian Peran Kelompok
 
