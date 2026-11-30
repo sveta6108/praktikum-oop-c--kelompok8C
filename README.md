@@ -27,7 +27,6 @@ Program menyediakan fitur untuk menambahkan alat baru, menambah atau mengurangi 
 
 ## 3. Konsep OOP yang Digunakan
 
-Program menggunakan class `AlatLaboratorium` untuk merepresentasikan setiap alat.
 
 | Atribut | Tipe data | Keterangan |
 |---|---|---|
@@ -45,7 +44,6 @@ Method utama:
 
 Konsep OOP yang diterapkan meliputi class dan object, encapsulation, constructor, method, serta penggunaan `vector` untuk menyimpan kumpulan objek.
 
-> Catatan: rincian constructor, getter, setter, `private`/`public`, dan keyword `this` perlu dicocokkan dengan isi akhir `AlatLaboratorium.hpp` dan `AlatLaboratorium.cpp`.
 
 ## 4. Struktur Folder
 
@@ -202,7 +200,6 @@ Ringkasan stok akhir berdasarkan output daftar:
 
 ### 6.6 Screenshot pengujian
 
-Simpan screenshot asli ke `docs/screenshot/` dengan nama file berikut agar gambar tampil di README.
 
 **Tambah alat baru**
 
